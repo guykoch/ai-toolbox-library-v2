@@ -1,7 +1,7 @@
 # AI Toolbox — library snapshot
 
-Updated automatically by the app: 2026-12-03 08:24 UTC.
-Tools: 294 active, 0 archived. Prompt libraries: 46 (14 open source, 4,620 prompts copied into Find a prompt).
+Updated automatically by the app: 2026-12-03 08:25 UTC.
+Tools: 294 active, 0 archived. Prompt libraries: 46 (14 open source, 4,670 prompts copied into Find a prompt).
 Rules: 16. Agents: 20. Automations: 8. Playbooks: 19.
 
 ## Tools (active)
@@ -321,7 +321,7 @@ None.
 | p6 | Microsoft Copilot Prompt Gallery | Business & productivity | Official | no | copy failed | Microsoft 365 work: meeting recaps, proposals, Excel analysis and scheduling in Word, Excel and Teams. | https://copilot.cloud.microsoft/en-US/prompts |
 | p7 | ClickUp AI Prompt Templates | Business & productivity | Free | no | copy failed | Fill-in-the-blank templates for project plans, roadmaps, blog outlines and brand voice. | https://clickup.com/blog/ai-prompt-workflow-templates/ |
 | p8 | Orbit Media B2B Marketing Prompts | Business & productivity | Free | no | 60 | B2B content marketing: articles, case studies, webinar scripts and email sequences, with real output examples. | https://www.orbitmedia.com/blog/ai-marketing-prompts/ |
-| p9 | Momentum Revenue Prompts | Business & productivity | Free | no | copying… | Sales reps: cold outreach, objection handling, discovery-call prep and competitive positioning. | https://www.momentum.io/resources/ai-prompts |
+| p9 | Momentum Revenue Prompts | Business & productivity | Free | no | 50 | Sales reps: cold outreach, objection handling, discovery-call prep and competitive positioning. | https://www.momentum.io/resources/ai-prompts |
 | p41 | Gemini stock analysis prompts | Business & productivity | Community | no | copy failed | Analyzing a stock like an analyst with Gemini: 10 ready prompts. | https://facebook.com/61571991616735/posts/pfbid02g9Fk5iWkhucB8v5ptETFfBJRtUZkcx6rkvDTzmzV27FTYMTaGLetYksFx1QixWbtl/ |
 | p10 | cursor.directory | Coding | Community | no | copy failed | Setting up AI coding tools: ready rule files per tech stack (Next.js, Python, React) for Cursor and Windsurf. | https://cursor.directory |
 | p11 | Anthropic Prompt Engineering Tutorial | Coding | Official | no | copy failed | Learning prompt engineering hands-on: 9 chapters of exercises with bad vs. good prompt examples. | https://github.com/anthropics/prompt-eng-interactive-tutorial |
@@ -330,7 +330,7 @@ None.
 | p40 | Lovable Israel prompts (פרומפטים \| Lovable Israel) | Coding | Community | no | — | Building apps in Lovable: ready-made prompts, including a detailed accessibility-toolbar prompt (Hebrew). | https://lovable-ai.co.il/prompts |
 | p44 | OpenClaw security hardening prompt | Coding | Community | no | copy failed | Protecting an OpenClaw agent: a system prompt that refuses to leak secrets and resists manipulation. | https://facebook.com/100002717045940/posts/pfbid02jwe8ahZx9zBd9HCPAi35agyCPWzwDPH3crgwhuex234QGQceW5WdtZQWH3p6ukvil/ |
 | p13 | SlideSpeak Slide Design Prompts | Slides, web & app design | Open source | yes | 128 | Making decks look designed: 120+ slide styles (pitch, consulting, finance) with colors, fonts and a ready prompt. | https://slidespeak.co/slide-design-prompts |
-| p14 | OpenDesign | Slides, web & app design | Open source | yes | — | Starting a deck, website or app screen from a ready design system, previewed live and exportable. | https://open-design.ai/ |
+| p14 | OpenDesign | Slides, web & app design | Open source | yes | copying… | Starting a deck, website or app screen from a ready design system, previewed live and exportable. | https://open-design.ai/ |
 | p15 | Superdesign Prompt Library | Slides, web & app design | Free | no | copy failed | Picking a website or UI look fast: thousands of styles (bento, minimal, editorial) with live previews. | https://superdesign.dev/library |
 | p16 | awesome-design-md (VoltAgent) | Slides, web & app design | Open source | yes | 84 | Making your site look like a famous brand (Stripe, Linear, Apple…): drop-in DESIGN.md files for AI coding tools. | https://github.com/voltagent/awesome-design-md |
 | p17 | awesome-design-skills (TypeUI) | Slides, web & app design | Open source | yes | 67 | Giving AI-built apps a distinct look: 67 visual styles (glassmorphism, editorial, corporate) as design files. | https://github.com/bergside/awesome-design-skills |
