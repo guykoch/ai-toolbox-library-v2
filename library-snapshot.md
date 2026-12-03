@@ -1,7 +1,7 @@
 # AI Toolbox — library snapshot
 
-Updated automatically by the app: 2026-12-03 08:46 UTC.
-Tools: 294 active, 0 archived. Prompt libraries: 46 (14 open source, 8,761 prompts copied into Find a prompt).
+Updated automatically by the app: 2026-12-03 08:47 UTC.
+Tools: 294 active, 0 archived. Prompt libraries: 46 (14 open source, 8,840 prompts copied into Find a prompt).
 Rules: 16. Agents: 20. Automations: 8. Playbooks: 19.
 
 ## Tools (active)
@@ -317,7 +317,7 @@ None.
 | p3 | prompts.chat (Awesome ChatGPT Prompts) | All-purpose libraries | Open source | yes | 3058 | Turning the AI into any expert ("act as…"): 3,000+ role prompts across business, writing, coding and images. | https://prompts.chat |
 | p4 | Fabric Patterns | All-purpose libraries | Open source | yes | 266 | Repeatable one-job tasks: summarize a talk, extract key ideas, check claims, threat-model. About 270 sharp patterns. | https://github.com/danielmiessler/fabric/tree/main/data/patterns |
 | p5 | awesome-claude-prompts | All-purpose libraries | Open source | yes | 129 | Claude-specific prompts: marketing copy, emails, decision-making, plus Claude Code and system-prompt examples. | https://github.com/langgptai/awesome-claude-prompts |
-| p39 | 10 NotebookLM prompts (10 פרומפטים ל־NotebookLM) | All-purpose libraries | Community | no | — | Getting more out of NotebookLM: 10 copy-paste prompts with tips on sources and citations (Hebrew). | https://eilon.co/10-%d7%a4%d7%a8%d7%95%d7%9e%d7%a4%d7%98%d7%99%d7%9d-%d7%9c-notebooklm-%d7%a9%d7%a9%d7%99%d7%a0%d7%95/ |
+| p39 | 10 NotebookLM prompts (10 פרומפטים ל־NotebookLM) | All-purpose libraries | Community | no | 46 | Getting more out of NotebookLM: 10 copy-paste prompts with tips on sources and citations (Hebrew). | https://eilon.co/10-%d7%a4%d7%a8%d7%95%d7%9e%d7%a4%d7%98%d7%99%d7%9d-%d7%9c-notebooklm-%d7%a9%d7%a9%d7%99%d7%a0%d7%95/ |
 | p6 | Microsoft Copilot Prompt Gallery | Business & productivity | Official | no | copy failed | Microsoft 365 work: meeting recaps, proposals, Excel analysis and scheduling in Word, Excel and Teams. | https://copilot.cloud.microsoft/en-US/prompts |
 | p7 | ClickUp AI Prompt Templates | Business & productivity | Free | no | copy failed | Fill-in-the-blank templates for project plans, roadmaps, blog outlines and brand voice. | https://clickup.com/blog/ai-prompt-workflow-templates/ |
 | p8 | Orbit Media B2B Marketing Prompts | Business & productivity | Free | no | 60 | B2B content marketing: articles, case studies, webinar scripts and email sequences, with real output examples. | https://www.orbitmedia.com/blog/ai-marketing-prompts/ |
@@ -327,7 +327,7 @@ None.
 | p11 | Anthropic Prompt Engineering Tutorial | Coding | Official | no | copy failed | Learning prompt engineering hands-on: 9 chapters of exercises with bad vs. good prompt examples. | https://github.com/anthropics/prompt-eng-interactive-tutorial |
 | p12 | PromptDen | Coding | Free | no | copy failed | Developer tasks: debugging, architecture and DevOps, with prompts shown next to sample code. | https://promptden.com |
 | p31 | Awesome Cursor Rules | Coding | Open source | yes | copy failed | Configuring Cursor AI: curated .mdc rules for frameworks, backends, and testing to enforce coding standards. | https://github.com/PatrickJS/awesome-cursorrules |
-| p40 | Lovable Israel prompts (פרומפטים \| Lovable Israel) | Coding | Community | no | — | Building apps in Lovable: ready-made prompts, including a detailed accessibility-toolbar prompt (Hebrew). | https://lovable-ai.co.il/prompts |
+| p40 | Lovable Israel prompts (פרומפטים \| Lovable Israel) | Coding | Community | no | 32 | Building apps in Lovable: ready-made prompts, including a detailed accessibility-toolbar prompt (Hebrew). | https://lovable-ai.co.il/prompts |
 | p44 | OpenClaw security hardening prompt | Coding | Community | no | copy failed | Protecting an OpenClaw agent: a system prompt that refuses to leak secrets and resists manipulation. | https://facebook.com/100002717045940/posts/pfbid02jwe8ahZx9zBd9HCPAi35agyCPWzwDPH3crgwhuex234QGQceW5WdtZQWH3p6ukvil/ |
 | p13 | SlideSpeak Slide Design Prompts | Slides, web & app design | Open source | yes | 128 | Making decks look designed: 120+ slide styles (pitch, consulting, finance) with colors, fonts and a ready prompt. | https://slidespeak.co/slide-design-prompts |
 | p14 | OpenDesign | Slides, web & app design | Open source | yes | 1712 | Starting a deck, website or app screen from a ready design system, previewed live and exportable. | https://open-design.ai/ |
@@ -354,7 +354,7 @@ None.
 | p28 | Prompts that write prompts | Thinking patterns | Official | no | 59 | Writing better prompts: turn one sentence into a full structured prompt, and study real system prompts of top AI tools. | https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools |
 | p29 | DAIR.AI Prompt Engineering Guide | Thinking patterns | Open source | yes | 765 | Mastering core prompting patterns: references for CoT, ReAct, meta-prompting, and hands-on LLM application recipes. | https://www.promptingguide.ai/ |
 | p30 | ChatGPT Prompts for Academic Writing | Thinking patterns | Academic | no | 4 | Academic paper writing: prompts for topic brainstorming, literature reviews, drafting paper sections, and academic editing. | https://github.com/ahmetbersoz/chatgpt-prompts-for-academic-writing |
-| p36 | Lyra Prompt (AI Prompt Generator & Directory) | Thinking patterns | Free | no | copying… | Turning a vague request into a sharp prompt with Lyra's 4-step method, or browsing ready prompts. | https://lyraprompt.com/ |
+| p36 | Lyra Prompt (AI Prompt Generator & Directory) | Thinking patterns | Free | no | 1 | Turning a vague request into a sharp prompt with Lyra's 4-step method, or browsing ready prompts. | https://lyraprompt.com/ |
 | p42 | Claude anti-sycophancy prompt | Thinking patterns | Community | no | copy failed | Making Claude a real sparring partner: a settings prompt that tells it to push back instead of flatter. | https://facebook.com/100002717045940/posts/pfbid0YbYQht5K5Darmt7KtZASH29yAxQwa1yqo3TC8UdtUQccmLmM4E6eqgijxWmvgbjHl/ |
 | p43 | Claude anti-glazing prompt | Thinking patterns | Community | no | copy failed | Stopping Claude from flattering you: it stress-tests ideas and leads with weaknesses. | https://facebook.com/reel/955735520376190/ |
 
